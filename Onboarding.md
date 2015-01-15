@@ -1,7 +1,11 @@
 ## Javascript
+### Frameworks
 * Node.js
-* Socket.io
 * Angular.js
+
+### Libraries
+* Socket.io
+* lodash
 
 ## Pre-processors
 * Jade
