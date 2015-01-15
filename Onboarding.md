@@ -1,8 +1,8 @@
-# Javascript
+## Javascript
 * Node.js
 * Socket.io
 * Angular.js
 
-# Pre-processors
+## Pre-processors
 * Jade
 * Stylus
